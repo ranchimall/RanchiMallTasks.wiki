@@ -7,7 +7,7 @@
 # This document is editable
 Anyone who designs and documents a new task, is supposed to describe the same here. The wiki page will include the title of all RanchiMall projects which will be managed under the Task Management System using RIBC.
 
-#Daily Updates by participants
+# Daily Updates by participants
 ## Format: Name, Date, Link to review work, Update
 
 Please put your updates here
