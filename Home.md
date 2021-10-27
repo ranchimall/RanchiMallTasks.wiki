@@ -4,4 +4,4 @@
 3. Server Management -- Cloud Droplet Management, Docker, Nginx and Flosights
 4. Marketing -- Dot Circle Marketing for Content Collaboration
 
-# this document is editable
+# This document is editable
