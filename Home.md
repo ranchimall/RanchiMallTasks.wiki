@@ -10,5 +10,5 @@ Anyone who designs and documents a new task, is supposed to describe the same he
 # Daily Updates by participants
 ## Format: Name, Date, Link to review work, Update
 
-Please put your updates here
-
+# Please put your updates here
+* Richa Jain is the team member. A virtual meeting was conducted on 29th October, 2007
