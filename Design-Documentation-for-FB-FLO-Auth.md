@@ -21,12 +21,13 @@ CHECKLOGINSTATUS function is checked at t op  of every page
 checkLoginStatus()
   
 EVERY FILES HAS THIS ON TOP
-
+````php
  require_once '../includes/imp_files.php';
     
    if (!checkLoginStatus()) {
         return false;
     }
+````
 
 AND THIS IS HOW THE LOGIN STATUS IS CHECKED
 ````php
