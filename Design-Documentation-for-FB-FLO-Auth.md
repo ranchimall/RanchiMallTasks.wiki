@@ -67,3 +67,15 @@ if (checkLoginStatus()) {
     $user_email = isset($_SESSION['email']) ? $_SESSION['email'] : '';
 }
 ````
+
+5. How does logout work
+
+Code from logout.php
+
+````php
+<?php 
+session_start();
+session_destroy();
+header("Location: index.php");         
+?>
+````
