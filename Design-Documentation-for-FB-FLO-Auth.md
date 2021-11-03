@@ -17,7 +17,7 @@ So session and login tokens are not stored in DB
 We do not have record of when was login made
 
  2. How Login status is checked in every page 
-CHECKLOGINSTATUS function is checked at t op  of every page
+CHECKLOGINSTATUS function is checked at top of every page
 checkLoginStatus()
   
 EVERY FILES HAS THIS ON TOP
