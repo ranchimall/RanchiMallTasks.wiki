@@ -1,1 +1,45 @@
 # All design specs will be here
+
+ - customer table will be expanded to have flo_id as an additional field
+ - customer table will also have auth_random as the secret that needs to be encrypted
+ - Login Process: a given FLO ID will say it wants to authenticate. The server will send it a random number. The FLO ID has to digitally sign that random number. There willbe replay attack protection. The random will be stored in customer table. The random needs to be refreshed every time a new login is generated. 
+
+## Notes
+
+customer is the table with all the users
+It only has action or not active
+
+So session and login tokens are not stored in DB
+We do not have record of when was login made
+
+DB Name is ranchi8_flexchange8
+
+==
+CHECKLOGINSTATUS
+checkLoginStatus()
+  
+EVERY FILES HAS THIS ON TOP
+ require_once '../includes/imp_files.php';
+    
+   if (!checkLoginStatus()) {
+        return false;
+    }
+
+AND THIS IS HOW THE LOGIN STATUS IS CHECKED
+
+function checkLoginStatus() {
+    if(!isset($_SESSION['fb_id']) || !isset($_SESSION['user_id']) || !isset($_SESSION['user_name'])) {
+        return false;
+    }
+    return true;
+}
+
+==
+
+WE ARE INTERESTED IN THIS fb_id
+
+isset($_SESSION['fb_id'])
+
+Searching for fb_id
+
+fb_id is a field in database
