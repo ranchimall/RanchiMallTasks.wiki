@@ -21,6 +21,7 @@ CHECKLOGINSTATUS function is checked at t op  of every page
 checkLoginStatus()
   
 EVERY FILES HAS THIS ON TOP
+
  require_once '../includes/imp_files.php';
     
    if (!checkLoginStatus()) {
@@ -28,13 +29,14 @@ EVERY FILES HAS THIS ON TOP
     }
 
 AND THIS IS HOW THE LOGIN STATUS IS CHECKED
-
+````php
 function checkLoginStatus() {
     if(!isset($_SESSION['fb_id']) || !isset($_SESSION['user_id']) || !isset($_SESSION['user_name'])) {
         return false;
     }
     return true;
 }
+````
 
 3. Notes about  fb_id
 
