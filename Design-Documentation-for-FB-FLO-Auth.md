@@ -1,4 +1,4 @@
-# All design specs will be here
+## Basic design outline
 
  - customer table will be expanded to have flo_id as an additional field
  - customer table will also have auth_random as the secret that needs to be encrypted
@@ -79,3 +79,9 @@ session_destroy();
 header("Location: index.php");         
 ?>
 ````
+
+## Impact Analysis on other part of the application
+
+1. All pages use fb_id variable. So this variable needs to be preserved.
+2. There are a couple of queries referencing data fields like email and last name, full name etc given by Facebook. They need to be expanded such that FLO ID is used in its place if the data is not available.
+ 
