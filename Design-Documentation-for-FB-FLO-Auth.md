@@ -5,6 +5,8 @@
  - Login Process: a given FLO ID will say it wants to authenticate. The server will send it a random number. The FLO ID has to digitally sign that random number. There willbe replay attack protection. The random will be stored in customer table. The random needs to be refreshed every time a new login is generated. 
  - the existing fb_id variable will have to be ORed with flo_id variable in order to maintain backward capability
  - If the username is not present, then only FLO ID will be used as name. (Or we can make user ID  mandatory)
+ - We can have a second FLO ID too in system for important transactions
+ - checkLoginStatus() is function that check authentication status at top of every page 
 
 ## Notes
 
@@ -14,7 +16,6 @@ It only has action or not active
 So session and login tokens are not stored in DB
 We do not have record of when was login made
 
-DB Name is ranchi8_flexchange8
 
 ==
 CHECKLOGINSTATUS
