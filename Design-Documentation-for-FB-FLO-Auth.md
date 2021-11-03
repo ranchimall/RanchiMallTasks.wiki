@@ -85,7 +85,9 @@ header("Location: index.php");
 1. All pages use fb_id variable. So this variable needs to be preserved.
 2. There are a couple of queries referencing data fields like email and last name, full name etc given by Facebook. They need to be expanded such that FLO ID is used in its place if the data is not available.
  
-## Proposed Ideas
+## Proposed lines of thoughts (none confirmed)
 1. We could give an invitation link to people to enter their names and email. This will be an entra step
 2. We could have a second FLO ID  to reset any data
 3. flo_id will be a separate field
+4. Initially we could just manually add the FLO ID to the names
+
