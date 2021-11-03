@@ -91,3 +91,13 @@ header("Location: index.php");
 3. flo_id will be a separate field
 4. Initially we could just manually add the FLO ID to the names
 
+## Things that will go out
+
+1. from fbconfig.php: getLoginurl is from Facebook. And then this is also made available in footer.php
+
+````php
+} else {
+    // replace your website URL same as added in the developers.facebook.com/apps e.g. if you used http instead of https and you used non-www version or www version of your website then you must add the same here
+    $loginUrl = $helper->getLoginUrl('https://www.ranchimall.net/exchange/fbconfig.php', $permissions);
+}
+```
