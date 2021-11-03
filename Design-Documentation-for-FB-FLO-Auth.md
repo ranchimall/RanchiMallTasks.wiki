@@ -9,16 +9,15 @@
  - checkLoginStatus() is function that check authentication status at top of every page 
 
 ## Notes
-
+  1. Session Information not stored in Database
 customer is the table with all the users
-It only has action or not active
+It only has active field or not active. Currently it does not store any session information. It just checks with Facebook whether the useris authorised whenever user authenticates. This system works as there is no sensitive or privacy related information in our database.
 
 So session and login tokens are not stored in DB
 We do not have record of when was login made
 
-
-==
-CHECKLOGINSTATUS
+ 2. How Login status is checked in every page 
+CHECKLOGINSTATUS function is checked at t op  of every page
 checkLoginStatus()
   
 EVERY FILES HAS THIS ON TOP
@@ -37,12 +36,8 @@ function checkLoginStatus() {
     return true;
 }
 
-==
+3. Notes about  fb_id
 
-WE ARE INTERESTED IN THIS fb_id
-
+WE ARE INTERESTED IN Tfb_id
 isset($_SESSION['fb_id'])
-
-Searching for fb_id
-
-fb_id is a field in database
+fb_id is a field in customer table 
