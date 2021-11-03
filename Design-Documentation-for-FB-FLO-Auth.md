@@ -41,3 +41,26 @@ function checkLoginStatus() {
 WE ARE INTERESTED IN Tfb_id
 isset($_SESSION['fb_id'])
 fb_id is a field in customer table 
+
+4. Code for login verification
+
+````php
+//if logged in store user DB details
+$fb_id = null;
+$user_name = null;
+$user_id = null;
+$log_fullName = null;
+$user_email = null;
+
+if (checkLoginStatus()) {
+    if (isset($_SESSION['fb_id'], $_SESSION['user_name'], $_SESSION['user_id'])) {
+        $fb_id = $_SESSION['fb_id'];
+        $user_name = $_SESSION['user_name'];
+        $user_id = $_SESSION['user_id'];
+    } else {
+        redirect_to("logout.php");
+    }
+    $log_fullName = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : '';
+    $user_email = isset($_SESSION['email']) ? $_SESSION['email'] : '';
+}
+````
