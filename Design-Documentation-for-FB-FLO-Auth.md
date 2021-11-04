@@ -104,4 +104,6 @@ header("Location: index.php");
 
 ## Task List
 
-1. Expand the database to add two more fields: flo_id, auth_random. Modify the create DB script and backup functions appropriately. 
+1. Expand the database to add two more fields: flo_id, auth_random. Modify the create DB script and backup functions appropriately (this is the anchor change. Everything gets fixed after this).
+2. Modify fbconfig.php to change the logic for flo_id, and remove any reference to Facebook authentication
+3. Modify fb_id to include changes if the user has flo_id 
