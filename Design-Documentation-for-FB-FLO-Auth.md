@@ -102,6 +102,6 @@ header("Location: index.php");
 }
 ```
 
-##Task List
+## Task List
 
 1. Expand the database to add two more fields: flo_id, auth_random. Modify the create DB script and backup functions appropriately. 
