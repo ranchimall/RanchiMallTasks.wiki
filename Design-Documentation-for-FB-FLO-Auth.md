@@ -107,3 +107,11 @@ header("Location: index.php");
 1. Expand the database to add two more fields: flo_id, auth_random. Modify the create DB script and backup functions appropriately (this is the anchor change. Everything gets fixed after this).
 2. Modify fbconfig.php to change the logic for flo_id, and remove any reference to Facebook authentication
 3. Modify fb_id variable to include changes if the user has flo_id 
+
+## Expansion
+
+1. Have a database of username and FLO IDs
+2. Have people enter FLO IDs in that customer table
+3. Link all applications with that FLO ID
+4. Or you just have FLO IDs in your system
+5. It will be easy to link customers if you had this system
