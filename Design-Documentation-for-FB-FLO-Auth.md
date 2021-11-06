@@ -119,6 +119,11 @@ if (isset($UserClass)) {
 ````php
 $fb_id = isset($profile['id']) ? $profile['id'] : null;
 ````
+9. What is this in header.php
+````php
+$action_class_market = 'fb_log_in';
+$action_class_buy_sell = 'fb_log_in';
+````
 
 ## Impact Analysis on other part of the application
 
@@ -170,3 +175,4 @@ $fb_id = isset($profile['id']) ? $profile['id'] : null;
 ALTER TABLE `customer` ADD `flo_id` TEXT NOT NULL AFTER `is_active`, ADD `auth_random` TEXT NOT NULL AFTER `flo_id`;
 ````
 4. Modified text in header.php to Continue using FLO Address from Continue using Facebook which was earlier.
+5. Changed Line 10 in header.php from fbconfig.php to floconfig.php
