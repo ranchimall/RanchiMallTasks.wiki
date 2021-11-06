@@ -125,6 +125,33 @@ $action_class_market = 'fb_log_in';
 $action_class_buy_sell = 'fb_log_in';
 ````
 
+10. All instances of fb_log_in
+
+````php
+/home/rohit/Documents/exchangeRawFiles/auth_version/floconfig.php:
+   21  $fullName = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : "";
+   22  $user_logged_in = false;
+   23: $action_class_market = 'fb_log_in';
+   24: $action_class_buy_sell = 'fb_log_in';
+   25  
+   26  
+
+/home/rohit/Documents/exchangeRawFiles/auth_version/js/main.js:
+  418  function checkLoginStatusJS() {
+  419  
+  420:     $(document).on('click drop', '.fb_log_in', function (e) {
+  421          e.preventDefault();
+  422          $('#LoginModel').modal('toggle');
+
+/home/rohit/Documents/exchangeRawFiles/auth_version/views/header.php:
+   26  $fullName = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : "";
+   27  $user_logged_in = false;
+   28: $action_class_market = 'fb_log_in';
+   29: $action_class_buy_sell = 'fb_log_in';
+   30  if(checkLoginStatus()) {
+   31      $user_logged_in = true;
+````
+
 ## Impact Analysis on other part of the application
 
 1. All pages use fb_id variable. So this variable needs to be preserved.
