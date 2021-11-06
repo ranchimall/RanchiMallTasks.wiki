@@ -209,3 +209,4 @@ ALTER TABLE `customer` ADD `flo_id` TEXT NOT NULL AFTER `is_active`, ADD `auth_r
 ````
 4. Modified text in header.php to Continue using FLO Address from Continue using Facebook which was earlier.
 5. Changed Line 10 in header.php from fbconfig.php to floconfig.php
+6. Created a new function is_flo_registered in Users.php
