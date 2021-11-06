@@ -80,6 +80,21 @@ header("Location: index.php");
 ?>
 ````
 
+6. Code at header.php which also checks for user registration
+
+````php
+include_once 'fbconfig.php';
+$validate_user = null;
+if (isset($UserClass)) {
+    if (isset($fb_id)):
+        // check if user already registered
+        $validate_user = $UserClass->is_fb_registered($fb_id);
+        if($validate_user == "" || $validate_user == false) {
+            redirect_to('index.php');
+        }
+    endif;
+````
+
 ## Impact Analysis on other part of the application
 
 1. All pages use fb_id variable. So this variable needs to be preserved.
