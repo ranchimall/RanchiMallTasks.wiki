@@ -146,10 +146,10 @@ $fb_id = isset($profile['id']) ? $profile['id'] : null;
 ## Task List
 
 1. Expand the database to add two more fields: flo_id, auth_random. Modify the create DB script and backup functions appropriately (this is the anchor change. Everything gets fixed after this).
-2. Modify fbconfig.php to change the logic for flo_id, and remove any reference to Facebook authentication
-3. Modify fb_id variable to include changes if the user has flo_id 
+2. Modify fb_id variable to include changes if the user has flo_id. fb_id is being used. We need to copy old fb_id into flo_id for the system to work. And remove all references to old fb_id in db queries. And solve all inconsistencies.
+3. Modify fbconfig.php to change the logic for flo_id, and remove any reference to Facebook authentication
 4. Modify User registration logic in header.php and $UserClass->is_fb_registered($fb_id) at classes/User.php to check if the user is registered.
-5. fb_id is being used. We need to copy old fb_id into flo_id for the system to work. And remove all references to old fb_id in db queries. And solve all inconsistencies.
+
 
 ## Expansion
 
