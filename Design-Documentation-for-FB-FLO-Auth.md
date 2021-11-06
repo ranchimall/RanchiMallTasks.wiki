@@ -96,7 +96,7 @@ if (isset($UserClass)) {
 ````
 
 7. `fb_id` is being used at only one sql query. In classes/Users.php
-````sql
+````php
             $query = $this->db_connection->prepare("SELECT * FROM $this->customers_table WHERE `fb_id`=:fb_id");
             $query->bindValue(':fb_id', $fb_id, PDO::PARAM_STR);
             $query->execute();
