@@ -11,8 +11,8 @@
       - only unique content will have separate plates
    2. iterative content plate
       - Content that is created by editing already available content will be iterative content and will not create a new plate for each change
-      - each change will be stored as a point in the version history of the content reducing the total no. of UI elements
-      - only highest rated content in an iterative piece will be shown on top, un-rated content will be categorised for review by sub-admins
+      - each change will be stored as a point in the version history of the content with FLO ID of editor, reducing the total no. of UI elements
+      - only highest rated content in an iterative piece will be shown on top, un-rated content will be categorized for review by sub-admins
 - we plan to create a filtering system for rated and non-rated content to make the discovery and rating of content easier
 - we plan to add a feature that will allow previewing selected content before exporting it as HTML
 - we plan to add a feature to allow direct publication of articles from CC to RM Times by sub-admins
