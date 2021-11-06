@@ -110,9 +110,11 @@ header("Location: index.php");
 
 ## Expansion
 
+### Independent Database for customers and FO IDs
 1. Have a database of username and FLO IDs
 2. Have people enter FLO IDs in that customer table
 3. Link all applications with that FLO ID
 4. Or you just have FLO IDs in your system
 5. It will be easy to link customers if you had this system
 6. You don't need this DB for anything except for customer convenience. Customer needs to enter his FLO ID only once. Authentication is independent. But it might lead to surveillance.
+7. Its very easy to do it later. And this will lead to unnecessary scope expansion. 
