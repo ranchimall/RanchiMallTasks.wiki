@@ -95,6 +95,26 @@ if (isset($UserClass)) {
     endif;
 ````
 
+7. `fb_id` is being used at only one sql query. In classes/Users.php
+````sql
+            $query = $this->db_connection->prepare("SELECT * FROM $this->customers_table WHERE `fb_id`=:fb_id");
+            $query->bindValue(':fb_id', $fb_id, PDO::PARAM_STR);
+            $query->execute();
+
+            $rowCount = $query->rowCount();
+
+            if($rowCount) {
+
+                $user_obj = $query->fetchObject();
+
+                $update_query = $this->db_connection->prepare("UPDATE $this->customers_table
+                                                            SET `SaveDate`='$now'
+                                                            WHERE `fb_id`=:fb_id
+                                                            LIMIT 1");
+                $update_query->bindValue(':fb_id', $fb_id, PDO::PARAM_STR);
+                $update_query->execute();
+````
+
 ## Impact Analysis on other part of the application
 
 1. All pages use fb_id variable. So this variable needs to be preserved.
@@ -124,6 +144,7 @@ if (isset($UserClass)) {
 2. Modify fbconfig.php to change the logic for flo_id, and remove any reference to Facebook authentication
 3. Modify fb_id variable to include changes if the user has flo_id 
 4. Modify User registration logic in header.php and $UserClass->is_fb_registered($fb_id) at classes/User.php to check if the user is registered.
+5. fb_id is being used. We need to copy old fb_id into flo_id for the system to work. And remove all references to old fb_id in db queries. And solve all inconsistencies.
 
 ## Expansion
 
