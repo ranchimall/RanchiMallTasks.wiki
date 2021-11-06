@@ -142,3 +142,4 @@ if (isset($UserClass)) {
 ````sql
 ALTER TABLE `customer` ADD `flo_id` TEXT NOT NULL AFTER `is_active`, ADD `auth_random` TEXT NOT NULL AFTER `flo_id`;
 ````
+4. Modified text in header.php to Continue using FLO Address from Continue using Facebook which was earlier.
