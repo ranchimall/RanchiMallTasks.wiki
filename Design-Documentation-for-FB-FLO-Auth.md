@@ -187,6 +187,7 @@ $action_class_buy_sell = 'fb_log_in';
 3. Modify fbconfig.php to change the logic for flo_id, and remove any reference to Facebook authentication
 4. Modify User registration logic in header.php and $UserClass->is_fb_registered($fb_id) at classes/User.php to check if the user is registered.
 5. Change fb_log_in action to flo_log_in (just a variable name change)
+6. floPublicKey can be entered when the login is done by user. We need to only add flo_id in the database.
 
 
 ## Expansion
