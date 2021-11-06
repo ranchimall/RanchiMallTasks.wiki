@@ -221,3 +221,5 @@ ALTER TABLE `customer` ADD `flo_id` TEXT NOT NULL AFTER `is_active`, ADD `auth_r
         }
     endif;
 ````
+8. Added two functions check_flo_id_registration staus, and check_flo_id_active status with binary true or false return value in Users.php
+9.
