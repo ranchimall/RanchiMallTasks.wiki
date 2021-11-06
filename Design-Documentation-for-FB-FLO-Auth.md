@@ -122,3 +122,7 @@ header("Location: index.php");
 ## Execution Report
 1. FLO Authentication project is moved to execution phase.
 2. Three items in task list has to be done.
+3. Table alter commands (one time)
+````sql
+ALTER TABLE `customer` ADD `flo_id` TEXT NOT NULL AFTER `is_active`, ADD `auth_random` TEXT NOT NULL AFTER `flo_id`;
+````
