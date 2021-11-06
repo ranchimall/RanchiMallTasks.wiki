@@ -151,7 +151,11 @@ $action_class_buy_sell = 'fb_log_in';
    29: $action_class_buy_sell = 'fb_log_in';
    30  if(checkLoginStatus()) {
    31      $user_logged_in = true;
+
+
 ````
+11. $_SESSION['user_id'] is defined in is_fb_registered function in Users.php. Later $user_id is populated using this.
+
 
 ## Impact Analysis on other part of the application
 
