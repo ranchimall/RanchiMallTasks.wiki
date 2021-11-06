@@ -122,6 +122,7 @@ if (isset($UserClass)) {
 1. Expand the database to add two more fields: flo_id, auth_random. Modify the create DB script and backup functions appropriately (this is the anchor change. Everything gets fixed after this).
 2. Modify fbconfig.php to change the logic for flo_id, and remove any reference to Facebook authentication
 3. Modify fb_id variable to include changes if the user has flo_id 
+4. Modify User registration logic in header.php and $UserClass->is_fb_registered($fb_id) at classes/User.php to check if the user is registered.
 
 ## Expansion
 
