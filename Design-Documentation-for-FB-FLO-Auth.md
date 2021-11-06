@@ -99,6 +99,7 @@ if (isset($UserClass)) {
 
 1. All pages use fb_id variable. So this variable needs to be preserved.
 2. There are a couple of queries referencing data fields like email and last name, full name etc given by Facebook. They need to be expanded such that FLO ID is used in its place if the data is not available.
+3. fb_id is being used. We need to copy old fb_id into flo_id for the system to work. And remove all references to old fb_id in db queries 
  
 ## Proposed lines of thoughts (none confirmed)
 1. We could give an invitation link to people to enter their names and email. This will be an entra step
