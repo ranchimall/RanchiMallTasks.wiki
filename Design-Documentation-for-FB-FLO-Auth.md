@@ -118,3 +118,7 @@ header("Location: index.php");
 5. It will be easy to link customers if you had this system
 6. You don't need this DB for anything except for customer convenience. Customer needs to enter his FLO ID only once. Authentication is independent. But it might lead to surveillance.
 7. Its very easy to do it later. And this will lead to unnecessary scope expansion. 
+
+## Execution Report
+1. FLO Authentication project is moved to execution phase.
+2. Three items in task list has to be done.
