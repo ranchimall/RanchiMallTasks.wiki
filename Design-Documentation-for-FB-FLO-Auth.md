@@ -115,6 +115,11 @@ if (isset($UserClass)) {
                 $update_query->execute();
 ````
 
+8. We can change $fb_id at line 76 of fbconfig.php, and then $fb_id will be flo id from there oitself. 
+````php
+$fb_id = isset($profile['id']) ? $profile['id'] : null;
+````
+
 ## Impact Analysis on other part of the application
 
 1. All pages use fb_id variable. So this variable needs to be preserved.
