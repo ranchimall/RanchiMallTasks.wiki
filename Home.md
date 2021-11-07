@@ -6,3 +6,4 @@
 5. Javascript -- Fix voting in export function of Content Collaboration
 6. [[Python -- Rollback capability in token scanner|Design Documentation for Token tracking rollback]]
 7. [[Javascript -- Content Collaboration Efficiency and UI improvements | Content Collaboration Efficiency and UI improvements]]
+8. [[Python -- Swap SmartContract|Swap SmartContract]]
