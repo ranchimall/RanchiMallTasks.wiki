@@ -31,7 +31,7 @@
 2. One Crypto expert talking about subject selected by the journalist (if the subject gets an article published)
 3. One new student coming  another college independently and voting 
 
-## Dot Circle Methodology
+## Dot Circle Methodology (Check if circles are intersecting)
 1. Research and select dots
 2. Expand dots to circles
 3. Check if circles are intersecting
