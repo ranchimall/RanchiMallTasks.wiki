@@ -134,15 +134,17 @@ B. Price  fall will be allowed only if there are no current trades happening in 
 
 ==
 
-- PRICE RATE MODEL
+- PRICE RATE MODEL TO BE IMPLEMENTED
 1. FLOOR  RATE: Floor price + 10% per year. Floor prices can be updated every 30 days
 2. Starting Floor price .. 20% above Bittrex rates
-3. Price falls to be done when there is no trade for 1 hour (Or some time decided after experimentation).  Each price fall is 0.2 percent. 4. Prices cannot fall more than 4.8% in a day
+3. Price falls to be done when there is no buyers for 1 hour (Or some time decided after experimentation).  Each price fall is 0.2 percent. 4. Prices cannot fall more than 4.8% in a day
 5. At any given system price, all buyers will be honored. The best rated sellers will be honored
-6. More than 100 percent increase not allowed in a day
+6. More than 12% percent increase not allowed in a day
 7. This system fixes prices as per a known algorithm. And then simply honors all buyers and selected sellers at that prices. 
 8. The control comes from selection of sellers.
-==
+9. If there are no sellers for 1 hour, then prices will incease 0.5 percent.
+10. People will only press  BUY or SELL, and enter quantity. And enter maximum anount of money to buy, or minimum amount of money to sell.
+
 
     
 
