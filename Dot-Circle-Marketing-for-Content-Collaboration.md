@@ -37,7 +37,7 @@
 3. Check if circles are intersecting
 
 # Team working on this
-1. Saket Anand
+1. Saket Anand -- Team Leader
 2. Shambhavi
 3. Shivangi
 4. Vivek
