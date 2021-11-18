@@ -10,7 +10,7 @@
 5. Rupee token transfers .. we can do using Merkle trees. NOT TO BE DONE RIGHT NOW 
 
 # Rate Model Discussions -- Core questions
-1. What will be the base price = FLO price on Bittrex
+1. What will be the base price = FLO price on Bittrex plus some markup
 
 2. How will the price increase ?
   - If volume of buy orders are higher than volume of sell orders, then price should increase
