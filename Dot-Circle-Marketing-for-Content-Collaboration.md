@@ -36,7 +36,7 @@
 2. Expand dots to circles
 3. Check if circles are intersecting
 
-# Team working on this
+## Team working on this
 1. Saket Anand -- Team Leader
 2. Shambhavi
 3. Shivangi
@@ -44,3 +44,5 @@
 5. All CC interns
 6. Rohit Tripathy
 
+## Execution Updates 
+1. Saket to provide .. One update every three days.
