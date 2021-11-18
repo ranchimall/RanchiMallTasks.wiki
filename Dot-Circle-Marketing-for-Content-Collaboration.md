@@ -16,9 +16,14 @@
 3. Crypto Writers: Let them contribute with some Crypto issues and subjects. (They will just tell subjects .. what subjects should be write on ..)
 
 ## Whats the initial metrics and targets
-1. Local journalists: 3 journalists giving 10 assignments
+1. Local journalists: 3 journalists giving 10 assignments with quality index 10 initially
 2. English Students: 100 votes coming from English students.
 3. Crypto writers and readers: 4 Crypto subjects coming from 2 Crypto expert (2 each)
+
+## What is the progression plan
+1. Local journalists: (number of journalists - number of articles - quality score 100 max)3 - 10 - 10 ; 5 - 20 - 10 ; 10 - 30 - 20 ; 10 - 30 - 50 High Quality ; Improve the quality index to 100 each (At the end of process we will get 10 journalist leading to 30 articles producing high quality articles with score of at least 100. 
+2. English Students: (number of votes) 100 - 200 - 500 
+3. Crypto writers and readers: (Number of Cryto Experts - Number of topics coming from them ) 4 Crypto subjects coming from 2 Crypto expert (2 each) 4 - 2 ; 6 - 3 ; 10 - 4
 
 ## Dot Circle Methodology
 1. Research and select dots
