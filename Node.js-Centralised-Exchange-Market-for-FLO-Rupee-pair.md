@@ -89,7 +89,61 @@ Only the top 500 USD rated people get to sell (then remaining 5500 is eliminated
 
 ==
 
-Can we eliminate buyer .. ANSWER  IS NO
+Can we eliminate buyer .. ANSWER  IS IN SOME CASES
+If the market is very hot .. and there are no sellers .. then we will have to eliminate buyers (I can happen sometimes)
 
+IF YOU ELIMINATE BUYER THEN PRICES WILL FALL
+
+==
+
+MORE BUYERS THAN SELLERS .. PRICES WILL INCREASE
+MORE SELLERS THAN BUYERS .. PRICES WILL FALL
+
+==
+
+No constraints on buyers
+All constraints on sellers
+Prices can go up as fast as  possible
+They can only fall at the rate of 10% per day maximum
+
+===
+
+Minimum FLO prices below which trades will not be done 
+20% above Bittrex
+But we will select the sellers
+
+Anyone can be the buyer
+And sellers will be selected on their rating 
+
+If you buy from our system, you must sell at a higher price
+
+==
+
+How do we let a price fall happen
+
+If the highest trusted user SELL order volume is more than highest trusted user BUY volume, a 0.1 percent price fall will be allowed .. 
+
+Daily price fall of 2% is the maximum allowed
+Price  fall will be allowed only if there are no current trades happening in 1 hour 
+
+In 1 hour, no trade a price fall of 0.1%
+There is a floor below which prices will not fall
+Prices cannot increase more than 100% in one day
+Fast price increase is allowed. Fall will be slow
+No constraints on buyers. Sellers will be selected.
+Minimum price increase  of 10% per year for 10 years
+
+==
+
+PRICE RATE MODEL
+FLOOR  RATE: Floor price + 10% per year. Floor prices can be updated every 30 days
+Starting Floor price .. 20% above Bittrex rates
+Price falls to be done when there is no trade for 1 hour (Or some time decided after experimentation).  Each price fall is 0.2 percent. Prices cannot fall more than 4.8% in a day
+At any given system price, all buyers will be honored. The best rated sellers will be honored
+More than 100 percent increase not allowed in a day
+
+==
+
+    
 
 
