@@ -144,6 +144,7 @@ B. Price  fall will be allowed only if there are no current trades happening in 
 8. The control comes from selection of sellers.
 9. If there are no sellers for 1 hour, then prices will incease 0.5 percent.
 10. People will only press  BUY or SELL, and enter quantity. And enter maximum anount of money to buy, or minimum amount of money to sell.
+11. Another rule. You got to buy first before you sell.
 
 
     
