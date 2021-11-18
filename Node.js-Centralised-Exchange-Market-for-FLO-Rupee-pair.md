@@ -1,6 +1,6 @@
 # Things done
 1. Group rating mechanism has been done. It will search APIs for scores. If the scores are available, it will sort the orders.
-2. 
+
 
 # List of things to do
 1. Figure out scores of different categories of users
@@ -9,7 +9,7 @@
 4. Merkle roots so that scalability issues are sorted. If we get centralised trading stations, then we can put the net balances out using Merkle Roots. This  will extend centralised station into decentralised stations.
 5. Rupee token transfers .. we can do using Merkle trees. NOT TO BE DONE RIGHT NOW 
 
-# Rate Model Discussions DRAFT IDEAS
+# Rate Model Discussions -- Core questions
 1. What will be the base price = FLO price on Bittrex
 
 2. How will the price increase ?
@@ -19,6 +19,7 @@
 
 4. How will the price stabilization occur ?
 
+# Sample case for idea development
 The price is 10 USD per FLO
 Assuming one buyer comes .. he wants to buy 1500 USD of FLO Tokens .. He wants to buy 150 FLO 
 
