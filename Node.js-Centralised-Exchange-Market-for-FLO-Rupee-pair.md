@@ -79,7 +79,17 @@ Thats how we maintain prices
 Thats why we have rating system .. because it will allow us to eliminate sellers ..
 
 ==
-  
+
+1500 USD of buyer is there
+6000 USD of sellers
+
+If we eliminate 5500 USD  of sellers ..
+
+Only the top 500 USD rated people get to sell (then remaining 5500 is eliminated)  
+
+==
+
+Can we eliminate buyer .. ANSWER  IS NO
 
 
 
