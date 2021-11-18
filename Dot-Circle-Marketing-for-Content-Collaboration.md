@@ -36,4 +36,11 @@
 2. Expand dots to circles
 3. Check if circles are intersecting
 
+# Team working on this
+1. Saket Anand
+2. Shambhavi
+3. Shivangi
+4. Vivek
+5. All CC interns
+6. Rohit Tripathy
 
