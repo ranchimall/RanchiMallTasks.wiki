@@ -4,7 +4,7 @@
 2. English students in Ranchi colleges
 3. Crypto Readers
 
-# Strategy to approach the dots
+# Strategy to approach the dots (Research and select dots)
 ## Who are the initial people to approach ?
 1. Local journalists in Ranchi: Mayank from Dainik Jargan and Rakesh from Prabhat Khabar. Mr Naik from the Logical Indian.
 2. English students: Give marketings jobs to all our interns to go personally and give a prsentation. Maybe organize a contest
@@ -20,10 +20,16 @@
 2. English Students: 100 votes coming from English students.
 3. Crypto writers and readers: 4 Crypto subjects coming from 2 Crypto expert (2 each)
 
-## What is the progression plan
+## What is the progression plan (Expand dots to circles)
 1. Local journalists: (number of journalists - number of articles - quality score 100 max)3 - 10 - 10 ; 5 - 20 - 10 ; 10 - 30 - 20 ; 10 - 30 - 50 High Quality ; Improve the quality index to 100 each (At the end of process we will get 10 journalist leading to 30 articles producing high quality articles with score of at least 100. 
 2. English Students: (number of votes) 100 - 200 - 500 
 3. Crypto writers and readers: (Number of Cryto Experts - Number of topics coming from them ) 4 Crypto subjects coming from 2 Crypto expert (2 each) 4 - 2 ; 6 - 3 ; 10 - 4
+
+## How do we judge intersection
+
+1. One independent journalist talking about English student work independently
+2. One Crypto expert talking about subject selected by the journalist (if the subject gets an article published)
+3. One new student coming  another college independently and voting 
 
 ## Dot Circle Methodology
 1. Research and select dots
