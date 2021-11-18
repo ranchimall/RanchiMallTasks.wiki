@@ -6,7 +6,7 @@
 
 # Strategy to approach the dots (Research and select dots)
 ## Who are the initial people to approach ?
-1. Local journalists in Ranchi: Mayank from Dainik Jargan and Rakesh from Prabhat Khabar. Mr Naik from the Logical Indian.
+1. Local journalists in Ranchi: Mayank from Dainik Jargan and Rakesh from Prabhat Khabar. Mr Bharat Naik from the Logical Indian.
 2. English students: Give marketings jobs to all our interns to go personally and give a prsentation. Maybe organize a contest
 3. Crypto Writers and Readers: Manav from Blockhained India. Create a panel of Crypto Experts.  Their job is giving topics to write.
 
