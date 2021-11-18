@@ -21,3 +21,8 @@
 3. Crypto writers and readers: 4 Crypto subjects coming from 2 Crypto expert (2 each)
 
 ## Dot Circle Methodology
+1. Research and select dots
+2. Expand dots to circles
+3. Check if circles are intersecting
+
+
