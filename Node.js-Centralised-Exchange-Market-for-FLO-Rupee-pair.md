@@ -9,7 +9,7 @@
 4. Merkle roots so that scalability issues are sorted. If we get centralised trading stations, then we can put the net balances out using Merkle Roots. This  will extend centralised station into decentralised stations.
 5. Rupee token transfers .. we can do using Merkle trees. NOT TO BE DONE RIGHT NOW 
 
-#Rate Model Discussions DRAFT IDEAS
+# Rate Model Discussions DRAFT IDEAS
 1. What will be the base price = FLO price on Bittrex
 
 2. How will the price increase ?
@@ -65,7 +65,7 @@ Then the price will further fall to 7.5 USD per FLO
 
 And that point the trades will be done .. THIS IS NORMAL
 
-===
+# Ideas in development
 FIRST STRATEGY: ELIMIATE ALL BELOW PAR SELLERS ..
 - In our case .. we want to moderate rate of fall
 
@@ -78,7 +78,7 @@ FIRST STRATEGY: ELIMIATE ALL BELOW PAR SELLERS ..
 
 - Thats why we have rating system .. because it will allow us to eliminate sellers ..
 
-==
+#  Ideas in Development
 
 1. 1500 USD of buyer is there
 2. 6000 USD of sellers
@@ -87,26 +87,26 @@ FIRST STRATEGY: ELIMIATE ALL BELOW PAR SELLERS ..
 
 4. Only the top 500 USD rated people get to sell (then remaining 5500 is eliminated)  
 
-==
+# Ideas in development
 
 A. Can we eliminate buyer .. ANSWER  IS IN SOME CASES
 B. If the market is very hot .. and there are no sellers .. then we will have to eliminate buyers (I can happen sometimes)
 
 C. IF YOU ELIMINATE BUYER THEN PRICES WILL FALL
 
-==
+
 
 1. MORE BUYERS THAN SELLERS .. PRICES WILL INCREASE
 2. MORE SELLERS THAN BUYERS .. PRICES WILL FALL
 
-==
+# Ideas in Development
 
 1. No constraints on buyers
 2. All constraints on sellers
 3. Prices can go up as fast as  possible
 4. They can only fall at the rate of 10% per day maximum
 
-===
+# Ideas in development
 
 1. Minimum FLO prices below which trades will not be done 
 2. 20% above Bittrex
@@ -116,7 +116,7 @@ C. IF YOU ELIMINATE BUYER THEN PRICES WILL FALL
 5. And sellers will be selected on their rating 
 6. If you buy from our system, you must sell at a higher price
 
-==
+# Ideas in development
 
 - How do we let a price fall happen
 
@@ -132,7 +132,7 @@ B. Price  fall will be allowed only if there are no current trades happening in 
 5. No constraints on buyers. Sellers will be selected.
 6. Minimum price increase  of 10% per year for 10 years
 
-==
+# Final Design
 
 - PRICE RATE MODEL TO BE IMPLEMENTED
 1. FLOOR  RATE: Floor price + 10% per year. Floor prices can be updated every 30 days
