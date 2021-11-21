@@ -13,3 +13,7 @@
 
 # Execution Progress
 1. Create and Deposit for Swap Smart-contract done.
+
+## Testing issues 
+1. Collect all the database commits for an operation together in a 
+2. Use DRY principle and refactor code - duplication checks, Messages sent to SSE, 
