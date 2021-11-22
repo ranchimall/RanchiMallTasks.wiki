@@ -22,4 +22,4 @@
 ## Steps
 1. Start with Standard  UI
 2. Then apply Standard Operations
-3. Then the above sections
+3. Then create the above sections
