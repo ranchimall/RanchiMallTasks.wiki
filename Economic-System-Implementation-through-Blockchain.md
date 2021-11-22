@@ -13,11 +13,12 @@
 # Execution Plan
 ## Sections in Webpage
 
-- How to do production valuation
-- How to do consumption valuation
-- How to do ownership tokens
-- How to reserve pools
-- How to do conversions for different tokens
+- Overview section : Top view for everything
+- Production valuation section : This contains all the details how to do production valuation
+- Consumption Valuation section: This contains details how to do consumption valuation
+- Ownership Token Section: This contains details how to do ownership tokens, and links to smartcontract data
+- Reserve Pool section: This contains details of eserve pools
+- Conversion of tokens section: This contains deatils on how to do conversions for different tokens
 
 ## Steps
 1. Start with Standard  UI for page layout
