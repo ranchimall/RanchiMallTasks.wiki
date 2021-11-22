@@ -9,3 +9,17 @@
 4. So economic system is created with the underlying principle that increase consumption and you will get increased valuation 
 
 5. In this implementation we got to specifically define metrics for consumption and valuation, if we can do so then as consumption increases valuation will automatically increase. There is no need to approach an external investor as the system is itself attracting new investors who are getting increasing valuations
+
+# Execution Plan
+## Sections in Webpage
+
+- How to do production valuation
+- How to do consumption valuation
+- How to do ownership tokens
+- How to reserve pools
+- How to do conversions for different tokens
+
+## Steps
+1. Start with Standard  UI
+2. Then apply Standard Operations
+3. Then the above sections
