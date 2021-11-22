@@ -9,3 +9,4 @@
 8. [[Python -- Swap SmartContract|Swap SmartContract]]
 9. [[Docker -- Token Scanner + Ranchimallflo API + Floscout]]
 10. [[Node.js Centralised Exchange Market for FLO Rupee pair]]
+11. [[Economic System Implementation through Blockchain]]
