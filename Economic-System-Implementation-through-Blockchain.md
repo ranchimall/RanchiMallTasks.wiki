@@ -20,6 +20,7 @@
 - How to do conversions for different tokens
 
 ## Steps
-1. Start with Standard  UI
+1. Start with Standard  UI for page layout
 2. Then apply Standard Operations
 3. Then create the above sections
+4. Apply Standard Components for individual user interactions as needed
