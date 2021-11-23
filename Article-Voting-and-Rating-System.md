@@ -4,3 +4,5 @@
 3. Give details of Article voting technical system to Vivek, and enable economic system
 4. Finish article rating system
 
+# Problems I am facing
+1. I am not able to do sendGeneralData
