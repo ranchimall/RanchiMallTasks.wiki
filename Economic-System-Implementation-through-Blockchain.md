@@ -29,10 +29,10 @@
 ## UI changes 
 ### Overview page 
 It gives you an overview of important statistics. 
-Card 1 - System valuation, Number of tokens issued, per token system valuation
-Card 2 - Production valuation | Total intern payments, server costs, marketing costs 
-Card 3 - Consumption valuation | Valuation of per unit consumption, total number of units consumed
-Card 4 - Reserve Pool | Number of rupee#, BTC, ETH, FLO 
-Card 5 - Smart Contracts used, address, deposit format, participation format, last transactions 
+* Card 1 - System valuation, Number of tokens issued, per token system valuation
+* Card 2 - Production valuation | Total intern payments, server costs, marketing costs 
+* Card 3 - Consumption valuation | Valuation of per unit consumption, total number of units consumed
+* Card 4 - Reserve Pool | Number of rupee#, BTC, ETH, FLO 
+* Card 5 - Smart Contracts used, address, deposit format, participation format, last transactions 
 
 
