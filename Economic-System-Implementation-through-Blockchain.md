@@ -17,11 +17,22 @@
 - Production valuation section : This contains all the details how to do production valuation
 - Consumption Valuation section: This contains details how to do consumption valuation
 - Ownership Token Section: This contains details how to do ownership tokens, and links to smartcontract data
-- Reserve Pool section: This contains details of eserve pools
-- Conversion of tokens section: This contains deatils on how to do conversions for different tokens
+- Reserve Pool section: This contains details of reserve pools
+- Conversion of tokens section: This contains details on how to do conversions for different tokens
 
 ## Steps
 1. Start with Standard  UI for page layout
 2. Then apply Standard Operations
 3. Then create the above sections
 4. Apply Standard Components for individual user interactions as needed
+
+## UI changes 
+### Overview page 
+It gives you an overview of important statistics. 
+Card 1 - System valuation, Number of tokens issued, per token system valuation
+Card 2 - Production valuation | Total intern payments, server costs, marketing costs 
+Card 3 - Consumption valuation | Valuation of per unit consumption, total number of units consumed
+Card 4 - Reserve Pool | Number of rupee#, BTC, ETH, FLO 
+Card 5 - Smart Contracts used, address, deposit format, participation format, last transactions 
+
+
