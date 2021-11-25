@@ -6,4 +6,3 @@
 5. Put Github pages in RanchiMall Github for Merkle Tree, and Standard Operations
 
 # Problems I am facing
-1. I am not able to do sendGeneralData
