@@ -42,8 +42,19 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 ### Select hypothetical values for the following
 - Per unit consumption valuation
 - Number of tokens
+- Initial Valuation per token
 - Production valuation
 - Token release schedule
-- Initial Valuation per token
 - List of smartcontracts to be created
+- Who is the initial investor
+
+### Values selected for Article economic system
+- Per unit consumption valuation: Rs 10 vote
+- Number of tokens 10: million
+- Initial Valuation per token
+- Production valuation: USD 2300 USD per month (1000 USD people charges ; 1000 USD marketing costs; 300 USD server costs
+- Token release schedule: Roughly 230000 tokens per month
+- List of smartcontracts to be created: One way swap to convert rupee# into article#
+- Initial Investor - Rohit Tripathy
+
 
