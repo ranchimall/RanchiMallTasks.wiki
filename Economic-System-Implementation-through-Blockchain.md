@@ -46,6 +46,7 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 - Production valuation
 - Token release schedule
 - List of smartcontracts to be created
+- What is  Reserve Pool
 - Who is the initial anchor investor
 
 ### Values selected for Article economic system
@@ -55,11 +56,26 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 - Production valuation: USD 2300 USD per month (1000 USD people charges; 1000 USD marketing costs; 300 USD server costs)
 - Token release schedule: Roughly 230000 tokens per month for the first 4 months, if the valuation of token goes up by then, the number of tokens released will the actual production costs per month divided by per token valuation
 - List of smartcontracts to be created: One way swap to convert rupee# into article#
+- Reserve pool: F5ytRKeT16od1sT2i5og3fRwKCxrjbQZhL
 - Initial Anchor Investor - Rohit Tripathy
 
 
 ## Additional notes 
 1. One swap contract to swap article tokens against rupee tokens. The contract will source a price from an FLO address for the first 3 months and then through a market-determined mechanism delivered through an API after that
 
+## Things to do
+1. Create the market mechanism for per token price determination 
+2. Create the per token price communication mechanism to the swap smartcontract
+3. Create cloud addresses for static information
+4. Webpage should create mechanism to collect production costs
+5. Token release schedule would be through a smartcontract. Intially the tokens will be automatically released when production valuation is available. When consumption valuation is higher it will be released algorithmically (we need to figure out how to do this)
+6. Webpage should collect data to prepare consumption valuation (number of votes per article and the quality score attached to it)
+7. Wepgage should integrate with market (which will be swap smartcontract). Initially we need rupee# to article# conversion. Later we need article# to rupee# conversion 
+
+## How to do Oracle
+
+1. Delivered through a FLO Address
+2. Delivered through Cloud Address
+3. Delivered through API
 
 
