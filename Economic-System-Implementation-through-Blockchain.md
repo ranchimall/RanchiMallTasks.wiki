@@ -64,8 +64,8 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 1. One swap contract to swap article tokens against rupee tokens. The contract will source a price from an FLO address for the first 3 months and then through a market-determined mechanism delivered through an API after that
 
 ## Things to do
-1. Create the market mechanism for per token price determination 
-2. Create the per token price communication mechanism to the swap smartcontract
+1. Create the market mechanism for per token price determination (To be done by Rohit Tripathy)
+2. Create the per token price communication mechanism to the swap smartcontract (To be done by Rohit Tripathy)
 3. Create cloud addresses for static information
 4. Webpage should create mechanism to collect production costs
 5. Token release schedule would be through a smartcontract. Intially the tokens will be automatically released when production valuation is available. When consumption valuation is higher it will be released algorithmically (we need to figure out how to do this)
