@@ -38,4 +38,12 @@ It gives you an overview of important statistics.
 
 Note - In the token swap implementation for the Economic system, the reserve pool address will be the one depositing the swap token.  
 
+## How to configure Economic system for any product
+### Select hypothetical values for the following
+- Per unit consumption valuation
+- Number of tokens
+- Production valuation
+- Token release schedule
+- Initial Valuation per token
+- List of smartcontracts to be created
 
