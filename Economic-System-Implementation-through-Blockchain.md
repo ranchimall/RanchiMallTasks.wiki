@@ -46,7 +46,7 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 - Production valuation
 - Token release schedule
 - List of smartcontracts to be created
-- Who is the initial investor
+- Who is the initial anchor investor
 
 ### Values selected for Article economic system
 - Per unit consumption valuation: Rs 10 vote
@@ -55,6 +55,6 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 - Production valuation: USD 2300 USD per month (1000 USD people charges ; 1000 USD marketing costs; 300 USD server costs
 - Token release schedule: Roughly 230000 tokens per month
 - List of smartcontracts to be created: One way swap to convert rupee# into article#
-- Initial Investor - Rohit Tripathy
+- Initial Anchor Investor - Rohit Tripathy
 
 
