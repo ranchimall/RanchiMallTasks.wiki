@@ -71,7 +71,7 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 5. Token release schedule would be through a smartcontract. Intially the tokens will be automatically released when production valuation is available. When consumption valuation is higher it will be released algorithmically (we need to figure out how to do this)
 6. Webpage should collect data to prepare consumption valuation (number of votes per article and the quality score attached to it)
 7. Wepgage should integrate with market (which will be swap smartcontract). Initially we need rupee# to article# conversion. Later we need article# to rupee# conversion 
-8. Do smartcontract closure so that the balance can come to original depositor when we change from fixed FLO address ORacle to dynamic API based Oracle
+8. Do smartcontract closure so that the balance can come to original depositor when we change from fixed FLO address Oracle to dynamic API based Oracle. We can also do dynamic data through cloud address too.
 
 ## How to do Oracle
 
