@@ -50,11 +50,16 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 
 ### Values selected for Article economic system
 - Per unit consumption valuation: Rs 10 vote
-- Number of tokens 10: million
-- Initial Valuation per token
-- Production valuation: USD 2300 USD per month (1000 USD people charges ; 1000 USD marketing costs; 300 USD server costs
-- Token release schedule: Roughly 230000 tokens per month
+- Number of tokens in all : 10 million
+- Initial Valuation per token : $0.01 per token
+- Production valuation: USD 2300 USD per month (1000 USD people charges; 1000 USD marketing costs; 300 USD server costs)
+- Token release schedule: Roughly 230000 tokens per month for the first 4 months, if the valuation of token goes up by then, the number of tokens released will the actual production costs per month divided by per token valuation
 - List of smartcontracts to be created: One way swap to convert rupee# into article#
 - Initial Anchor Investor - Rohit Tripathy
+
+
+## Additional notes 
+1. One swap contract to swap article tokens against rupee tokens. The contract will source a price from an FLO address for the first 3 months and then through a market-determined mechanism delivered through an API after that
+
 
 
