@@ -71,6 +71,7 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 
 3. Create cloud addresses for static information
 4. Webpage should create mechanism to collect production costs
+  - Collect Intern costs  .. collect marketing costs .. collect server costs .. each of them is a cloud address (create cloud address for each of them). We need to capture these costs through rupee# expense head. Any marketing expense will need approval and then expense disbursal smartcontract will release rupee# for it. 
 5. Token release schedule would be through a smartcontract. Intially the tokens will be automatically released when production valuation is available. When consumption valuation is higher it will be released algorithmically (we need to figure out how to do this)
 6. Webpage should collect data to prepare consumption valuation (number of votes per article and the quality score attached to it)
 7. Wepgage should integrate with market (which will be swap smartcontract). Initially we need rupee# to article# conversion. Later we need article# to rupee# conversion 
