@@ -65,7 +65,7 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 
 ## Things to do
 1. Create the market mechanism for per token price determination (To be done by Rohit Tripathy)
-  - We  will initially increase the token price by one percent per month for 12 months .. that is .. 0.0001 USD per month for first 12 months
+  - We  will initially increase the token price by one percent per month for 12 months .. that is .. 0.0001 USD per month for first 12 months. In case the demand of article tokens increase by 100% of USD 2300 expected costs per month, then this will increase by 2% per month .. that is .. 0.0002 USD per month
 2. Create the per token price communication mechanism to the swap smartcontract (To be done by Rohit Tripathy)
 3. Create cloud addresses for static information
 4. Webpage should create mechanism to collect production costs
