@@ -50,7 +50,7 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 - Who is the initial anchor investor
 
 ### Values selected for Article economic system
-- Per unit consumption valuation: Rs 10 vote
+- Per unit consumption valuation: Rs 10 per vote
 - Number of tokens in all : 10 million
 - Initial Valuation per token : $0.01 per token
 - Production valuation: USD 2300 USD per month (1000 USD people charges; 1000 USD marketing costs; 300 USD server costs)
@@ -65,6 +65,7 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 
 ## Things to do
 1. Create the market mechanism for per token price determination (To be done by Rohit Tripathy)
+  - We  will initially increase the token price by one percent per month for 12 months .. that is .. 0.0001 USD per month for first 12 months
 2. Create the per token price communication mechanism to the swap smartcontract (To be done by Rohit Tripathy)
 3. Create cloud addresses for static information
 4. Webpage should create mechanism to collect production costs
