@@ -88,4 +88,5 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 2. The merkle root of the merkle tree is the summary hash of individual hashes of all transactions on the merkle tree. 
 3. Every transaction will not have transaction hash, but merkle path and merkle root which is unique identifier information. The merkle tree system will show a running balance of all FLO IDs. The system balance checker will simply read that balance through an API.
 4. The FLO ID token system balance checker will now check for FLO blockchain balance and FLO merkle tree balance. An additional incorporation message will be needed in blockchain to command balance checker to look into merkle tree for full balance.
-  
+5. Merkle transaction unique identifier is combination of merkle root, and merkle path of the transaction to the root. 
+6. When a new merkle tree is being contructed, the merkle root will not be available. So the balance also needs to include the current merkle tree under contruction temporary balance.   
