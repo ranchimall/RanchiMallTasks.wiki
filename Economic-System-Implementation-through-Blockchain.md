@@ -83,4 +83,9 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 2. Delivered through Cloud Address
 3. Delivered through API
 
-
+## Extension of token system to includ Merkle Balance
+1. The token system currently ony has blockchain balance for a FLO ID. We will have to include Merkle Tree balance in a FLO ID total balance. Merkle tree balance can be positive or negative. Blockchain balance will always be positive. A FLO ID can be given money either directly on the blockchain or in the merkle tree. When a balance is given in the merkle tree the giver must have previous balance either in the merkle tree itself, or in the blockchain. The total balance of the FLO ID will be sum of blockchain balance and merkle tree balance.
+2. The merkle root of the merkle tree is the summary hash of individual hashes of all transactions on the merkle tree. 
+3. Every transaction will not have transaction hash, but merkle path and merkle root which is unique identifier information. The merkle tree system will show a running balance of all FLO IDs. The system balance checker will simply read that balance through an API.
+4. The FLO ID token system balance checker will now check for FLO blockchain balance and FLO merkle tree balance. An additional incorporation message will be needed in blockchain to command balance checker to look into merkle tree for full balance.
+  
