@@ -13,7 +13,7 @@
 ## Flatten docker container 
 https://stackoverflow.com/questions/51600673/reclaim-disk-space-after-removing-file-from-docker-container
 
-  - docker export <CONTAINER ID> | docker import - flatten-container:latest
+  - docker export \<CONTAINER ID\> | docker import - flatten-container:latest
 
 
 
