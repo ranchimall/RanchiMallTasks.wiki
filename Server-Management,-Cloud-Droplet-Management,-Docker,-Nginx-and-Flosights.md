@@ -41,10 +41,11 @@ sudo tar -xvf go1.16.4.linux-amd64.tar.gz
 sudo mv go /usr/local    
 export GOROOT=/usr/local/go   
 export GOPATH=$HOME/Dev  
-export PATH=$GOPATH/bin:$GOROOT/bin:$PATH ```  
+export PATH=$GOPATH/bin:$GOROOT/bin:$PATH    
 
-`go get github.com/prasmussen/gdrive`  
-The gdrive binary should now be available at `$GOPATH/bin/gdrive`  
+go get github.com/prasmussen/gdrive ```  
+
+The gdrive binary should now be available at `$GOPATH/bin/gdrive`
 
 ### Usage
 https://www.youtube.com/watch?v=iZ16v__TpXU
