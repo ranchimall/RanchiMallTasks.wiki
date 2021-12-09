@@ -1,7 +1,7 @@
 ## Helpful commands 
 
   - sudo docker system df -v
-  - sudo docker prune -a --volumes 
+  - sudo docker system prune -a --volumes
   - sudo docker du 
   - sudo du -sh *
   - sudo df -h 
