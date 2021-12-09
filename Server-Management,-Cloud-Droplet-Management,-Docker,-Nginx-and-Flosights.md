@@ -23,4 +23,5 @@ https://stackoverflow.com/questions/51600673/reclaim-disk-space-after-removing-f
 5. Figure out how to flatten a Docker container and import it again 
 6. Remove unnecessary backups and folders from home by identifying the biggest size of files 
 
-
+## Backup Procedures
+1. Take token tracker DB backup from Stevejobs and transfer to RanchiMall2 backup folder. Inside that we will have folders for Token Tracker DB Backup, Flosight Backup Main and Testnet,  
