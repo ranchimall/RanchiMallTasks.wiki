@@ -31,3 +31,25 @@ https://stackoverflow.com/questions/51600673/reclaim-disk-space-after-removing-f
 5. Prepare bootstrap from weekly backup for Flosight Main
 6. Make sure you backup the data once, before deleting the old one.
 
+## How to install and use Gdrive 
+### Installation 
+https://tecadmin.net/install-go-on-ubuntu/
+
+1. Download the source files - 
+`wget https://dl.google.com/go/go1.16.4.linux-amd64.tar.gz `
+`sudo tar -xvf go1.16.4.linux-amd64.tar.gz `
+`sudo mv go /usr/local  `
+`export GOROOT=/usr/local/go `
+`export GOPATH=$HOME/Dev`
+`export PATH=$GOPATH/bin:$GOROOT/bin:$PATH `
+
+`go get github.com/prasmussen/gdrive`
+The gdrive binary should now be available at `$GOPATH/bin/gdrive`
+
+### Usage
+https://www.youtube.com/watch?v=iZ16v__TpXU
+
+1. gdrive upload filename
+2. gdrive list 
+3. gdrive download fileuniqueid( retrive from list )  
+
