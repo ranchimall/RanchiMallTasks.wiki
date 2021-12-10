@@ -1,12 +1,17 @@
 ## Helpful commands 
 
+### Docker
   - sudo docker system df -v
   - sudo docker system prune -a --volumes
   - sudo docker du 
-  - sudo du -sh *
-  - sudo df -h 
   - sudo docker rmi <imageid>
   - sudo docker container stop <containerid> && sudo docker container rm <containerid>
+  - sudo docker exec -it <running-container> /bin/sh
+  - sudo docker run -it image_name sh
+
+### Unix systems
+  - sudo du -sh *
+  - sudo df -h 
   - journalctl --vacuum-size=100M
   - journalctl --vacuum-time=10d
   
@@ -53,5 +58,5 @@ https://www.youtube.com/watch?v=iZ16v__TpXU
   
 1. gdrive upload filename  
 2. gdrive list  
-3. gdrive download fileuniqueid( retrive from list )  
+3. gdrive download fileuniqueid( retrieve from the list )  
 
