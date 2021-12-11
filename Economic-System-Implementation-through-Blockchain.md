@@ -64,9 +64,9 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 1. One swap contract to swap article tokens against rupee tokens. The contract will source a price from an FLO address for the first 3 months and then through a market-determined mechanism delivered through an API after that
 
 ## Things to do
-1. Create the market mechanism for per token price determination (To be done by Rohit Tripathy)
+1. Create the market mechanism for per token price determination 
   - We  will initially increase the token price by one percent per month for 12 months .. that is .. 0.0001 USD per month for first 12 months. In case the demand of article tokens increase by 100% of USD 2300 expected costs per month, then this will increase by 2% per month .. that is .. 0.0002 USD per month .. 5 year schedule .. the article per token price will increase by 1% per month is demand is normal, and will increase by 2% per month is demand is abnormal. Abnormal demand is more than 100% increase in total value of token investment offers compared to previous month. Normal increase is any increase in total value of token investment offers below 100% of previous month. We expect 5 years to be the expected time when investors can get an exit from their token unless another smartcontract independently gives them liquidity.
-2. Create the per token price communication mechanism to the swap smartcontract (To be done by Rohit Tripathy)
+2. Create the per token price communication mechanism to the swap smartcontract
   - Create a Javascript that will update cloud object value in some cloud address by 1% or 2%  per month depending upon the investment offers. The smartcontract will get investment offers information by reading the number of rejects due to non availability of article tokens in smartcontract. If the number of rejects is more than 100% of the last month article token sales, it is classified as abnormal demand, and the price per article token for next month will increase by 2%. The swap smartcontract will read a cloud address to find out the price to be applied at any time. And the JAvascript will update this cloud address once a month.
 
 3. Create cloud addresses for static information
