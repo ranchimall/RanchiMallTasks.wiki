@@ -5,4 +5,10 @@
 4. Finish article rating system
 5. Put Github pages in RanchiMall Github for Merkle Tree, and Standard Operations
 
-# Problems I am facing
+# Notes
+
+  - Everything is FLO Address
+  - Admin of the application
+  - Subadmin of the application
+  - Location where cloud stores General Data
+  - Location where cloud stores Object Data
