@@ -19,4 +19,4 @@
 
 - For fraud prevention, clients should use multiple vote count messages and trust what at least 51% of users are saying about vote count
 
-- One subadmin must do a backup count once every 7 days to prevent data deletion if no user ogs in for 7 days
+- One subadmin must do a backup count once every 7 days to prevent data deletion if no user logs in for 7 days
