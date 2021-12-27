@@ -91,3 +91,45 @@ Note - In the token swap implementation for the Economic system, the reserve poo
 4. The FLO ID token system balance checker will now check for FLO blockchain balance and FLO merkle tree balance. An additional incorporation message will be needed in blockchain to command balance checker to look into merkle tree for full balance.
 5. Merkle transaction unique identifier is combination of merkle root, and merkle path of the transaction to the root. 
 6. When a new merkle tree is being contructed, the merkle root will not be available. So the balance also needs to include the current merkle tree under contruction temporary balance.   
+
+
+###
+
+// FLO ID 
+
+// Uploading data to the cloud 
+
+myFloID 
+'FRqDRwA6odGncWkt2Woxnt6GTbNmDeMtP4'
+myPrivKey 
+'R9X1p1vWJh81P5bANLDxPH4EktbArDT3NndTQC3eVsWVur81m2vw'
+
+// Production Valuation 
+floCloudAPI.sendGeneralData("{people_charges:2000, marketing_costs:2000, server_costs:600}","production_valuation")
+
+// Consumption Valuation 
+floCloudAPI.sendGeneralData("{per_unit_consumption_valuation:0.03, number_of_units_consumed:30000000}", "consumption_valuation")
+
+// Ownership tokens 
+floCloudAPI.sendGeneralData("{ownership_tokens:100}", "ownership_tokens")
+{
+    production_valuation:{people_charges:2000, marketing_costs:2000, server_costs:600},
+    consumption_valuation:{per_unit_consumption_valuation:0.03, number_of_units_consumed:30000000}
+}
+
+// Economic system 
+floCloudAPI.sendGeneralData("{production_valuation:{people_charges:2000, marketing_costs:2000, server_costs:600},consumption_valuation:{per_unit_consumption_valuation:0.03, number_of_units_consumed:30000000}}","economicsystem_data")
+
+
+// Admin public and private keys 
+New FLO Address
+F6PV3LGrUVm2hASa5QYd85ob9G6cP81XGi
+
+// 
+floCloudAPI.sendGeneralData('{"people_charges":5000, "marketing_costs":500, "server_costs":900}','production_valuation')
+
+"overview":{"numberOf_tokens_issued":1000, "per_token_systemValuation":$5},
+"production_valuation":{"people_charges":5000, "marketing_costs":500, "server_costs":900},
+"consumption_valuation":{"valuation_per_unit":30, "total_units_consumed":500},
+"ownership_tokens":{}
+
