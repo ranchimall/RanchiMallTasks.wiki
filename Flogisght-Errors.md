@@ -75,3 +75,7 @@ describe('#put', function() {
     });
 
 ```
+
+## Find key and value
+1. For Block: Key is blockhash .. value is either formatted block information or raw block information
+2. For transaction: Key is txhash .. value is either formatter transaction information or raw transaction information
