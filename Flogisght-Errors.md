@@ -76,6 +76,25 @@ describe('#put', function() {
 
 ```
 
+## node_modules/flocore-node/lib/services/db/index.js
+
+```
+DB.prototype._setDataPath = function() {
+  assert(fs.existsSync(this.node.datadir), 'Node is expected to have a "datadir" property');
+  if (this.node.network === 'livenet' || this.node.network === 'mainnet') {
+    this.dataPath = this.node.datadir + '/flocorenode.db';
+  } else if (this.node.network === 'regtest') {
+      this.dataPath = this.node.datadir + '/regtest/flocorenode.db';
+  } else if (this.node.network === 'testnet') {
+      this.dataPath = this.node.datadir + '/testnet/flocorenode.db';
+  } else {
+    throw new Error('Unknown network: ' + this.network);
+  }
+};
+
+```
+
+
 ## Find key and value
 1. For Block: Key is blockhash .. value is either formatted block information or raw block information
 2. For transaction: Key is txhash .. value is either formatter transaction information or raw transaction information
