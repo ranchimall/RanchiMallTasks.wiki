@@ -58,31 +58,20 @@ describe('#_getInputValues', function() {
     });
   });
 ```
-## node_modules/flocore-node/test/services/transaction/index.unit.js
+## node_modules/flocore-node/test/services/db/index.unit.js
 
 ```Javascript
- describe('#_getInputValues', function() {
-
-    it('should get input values', function(done) {
-
+describe('#put', function() {
+    it('should put a value in the db', function(done) {
       var put = sandbox.stub().callsArgWith(2, null);
-      txService._db = { put: put };
-
-      sandbox.stub(txService, '_getTransaction').callsArgWith(2, null, tx.txid(), tx, {});
-
-      tx.__inputValues = [];
-
-      txService._getInputValues(tx, {}, function(err, values) {
-
+      dbService._store = { put: put };
+      dbService.put(new Buffer('key'), new Buffer('value'), function(err) {
         if (err) {
           return done(err);
         }
-
-        values.should.deep.equal([1139033, 1139033, 500000, 1139033]);
+        put.should.be.calledOnce;
         done();
-
       });
-
     });
-  });
+
 ```
