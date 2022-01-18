@@ -81,7 +81,7 @@ describe('#put', function() {
 
 ## node_modules/flocore-node/lib/services/db/index.js
 
-```
+```Javascript
 DB.prototype._setDataPath = function() {
   assert(fs.existsSync(this.node.datadir), 'Node is expected to have a "datadir" property');
   if (this.node.network === 'livenet' || this.node.network === 'mainnet') {
