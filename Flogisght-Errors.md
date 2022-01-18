@@ -113,6 +113,21 @@ DB.prototype.start = function(callback) {
   this._store.put(key, value, callback);
 
 ```
+## node_modules/flocore-node/lib/services/block/index.js
+
+```Javascript
+BlockService.prototype.onBlock = function(block, callback) {
+  var self = this;
+
+  setImmediate(function() {
+    callback(null, [{
+      type: 'put',
+      key: self._encoding.encodeBlockKey(block.rhash()),
+      value: self._encoding.encodeBlockValue(block)
+    }]);
+  });
+};
+```
 
 
 ## Find key and value
