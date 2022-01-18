@@ -92,6 +92,26 @@ DB.prototype._setDataPath = function() {
   }
 };
 
+DB.prototype.start = function(callback) {
+
+  if (!fs.existsSync(this.dataPath)) {
+    mkdirp.sync(this.dataPath);
+  }
+
+  this._store = levelup(this.levelupStore(this.dataPath), {
+    keyEncoding: 'binary',
+    valueEncoding: 'binary',
+    writeBufferSize: 8 * 1024 * 1024,
+    cacheSize: 1024 * 1024 * 1024 // 1 GB of memory for cache.
+  });
+
+  setImmediate(callback);
+
+};
+
+  this._store.get(key, opts, function(err, data) {
+  this._store.put(key, value, callback);
+
 ```
 
 
