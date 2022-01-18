@@ -128,7 +128,17 @@ BlockService.prototype.onBlock = function(block, callback) {
   });
 };
 ```
+## node_modules/flocore-node/lib/services/transaction/index.js
 
+```Javascript
+    // block hash
+    tx.__blockhash = opts.block.rhash();
+
+    var operations = [{
+      key: self._encoding.encodeTransactionKey(tx.txid()),
+      value: self._encoding.encodeTransactionValue(tx)
+    }];
+```
 
 ## Find key and value
 1. For Block: Key is blockhash .. value is either formatted block information or raw block information
