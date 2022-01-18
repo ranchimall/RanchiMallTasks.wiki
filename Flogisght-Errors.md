@@ -1,7 +1,8 @@
 # Inserting missing transaction and missing block in Flosight
 
 ## Service Architecture
-The whole product has service architecture. The services are started. They are listening, and then act when a match happens on network data.
+1. The whole product has service architecture. The services are started. They are listening, and then act when a match happens on network data.
+2. The block stores the transaction data. So we need to just store the full block data, and it will process the block and extract the transaction, and put it in its place
 
 ## From node_modules/flocore-node/test/services/db/index.unit.js  
 ```Javascript
