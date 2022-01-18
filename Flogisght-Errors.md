@@ -1,6 +1,6 @@
 Interesting
 
-From node_modules/flocore-node/test/services/db/index.unit.js  
+## From node_modules/flocore-node/test/services/db/index.unit.js  
 
 describe('#get', function() {
     it('should get a value from the db', function(done) {
@@ -16,3 +16,17 @@ describe('#get', function() {
     });
 
 USE dbService._store = { get: get }; in PUT format
+
+## From node_modules/flocore-node/test/services/db/index.unit.js 
+
+describe('#_setVersion', function() {
+    it('should set the version', function(done) {
+      var put = sandbox.stub(dbService, 'put').callsArgWith(2, null);
+      dbService._setVersion(function(err) {
+        put.should.be.calledOnce;
+        put.args[0][0].toString('hex').should.deep.equal('ffff76657273696f6e');
+        put.args[0][1].toString('hex').should.deep.equal('00000001');
+        done();
+      });
+    });
+  });
