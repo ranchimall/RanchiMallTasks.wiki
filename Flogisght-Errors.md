@@ -1,4 +1,4 @@
-Interesting
+# Inserting missing transaction and missing block in Flosight
 
 ## From node_modules/flocore-node/test/services/db/index.unit.js  
 
@@ -28,5 +28,32 @@ describe('#_setVersion', function() {
         put.args[0][1].toString('hex').should.deep.equal('00000001');
         done();
       });
+    });
+  });
+
+## node_modules/flocore-node/test/services/transaction/index.unit.js
+
+describe('#_getInputValues', function() {
+
+    it('should get input values', function(done) {
+
+      var put = sandbox.stub().callsArgWith(2, null);
+      txService._db = { put: put };
+
+      sandbox.stub(txService, '_getTransaction').callsArgWith(2, null, tx.txid(), tx, {});
+
+      tx.__inputValues = [];
+
+      txService._getInputValues(tx, {}, function(err, values) {
+
+        if (err) {
+          return done(err);
+        }
+
+        values.should.deep.equal([1139033, 1139033, 500000, 1139033]);
+        done();
+
+      });
+
     });
   });
