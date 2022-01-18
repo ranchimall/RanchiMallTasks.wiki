@@ -2,7 +2,7 @@
 
 ## Service Architecture
 1. The whole product has service architecture. The services are started. They are listening, and then act when a match happens on network data.
-2. The block stores the transaction data. So we need to just store the full block data, and it will process the block and extract the transaction, and put it in its place
+2. The block stores the header data as well as transaction data. So we need to just store the full block data, and it will process the block and extract the transaction, and put it in its place. https://learnmeabitcoin.com/technical/blkdat
 
 ## From node_modules/flocore-node/test/services/db/index.unit.js  
 ```Javascript
