@@ -1,7 +1,7 @@
 # Inserting missing transaction and missing block in Flosight
 
 ## From node_modules/flocore-node/test/services/db/index.unit.js  
-
+```Javascript
 describe('#get', function() {
     it('should get a value from the db', function(done) {
       var get = sandbox.stub().callsArgWith(2, null, 'data');
@@ -14,11 +14,11 @@ describe('#get', function() {
         done();
       });
     });
-
+```
 USE dbService._store = { get: get }; in PUT format
 
 ## From node_modules/flocore-node/test/services/db/index.unit.js 
-
+```Javascript
 describe('#_setVersion', function() {
     it('should set the version', function(done) {
       var put = sandbox.stub(dbService, 'put').callsArgWith(2, null);
@@ -30,9 +30,9 @@ describe('#_setVersion', function() {
       });
     });
   });
-
+```
 ## node_modules/flocore-node/test/services/transaction/index.unit.js
-
+```Javascript
 describe('#_getInputValues', function() {
 
     it('should get input values', function(done) {
@@ -57,3 +57,4 @@ describe('#_getInputValues', function() {
 
     });
   });
+```
