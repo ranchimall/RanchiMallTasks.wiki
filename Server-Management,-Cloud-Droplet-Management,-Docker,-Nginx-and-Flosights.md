@@ -60,3 +60,8 @@ https://www.youtube.com/watch?v=iZ16v__TpXU
 2. gdrive list  
 3. gdrive download fileuniqueid( retrieve from the list )  
 
+### ssh into docker
+1. ssh unix_account@server_name.org
+2. sudo docker container ls
+3. sudo docker exec -it <container_name> /bin/sh
+4. sudo docker exec -it e960eb376abd /bin/sh
