@@ -17,3 +17,9 @@
 ## Testing issues 
 1. Collect all the database commits for an operation together in a 
 2. Use DRY principle and refactor code - duplication checks, Messages sent to SSE, 
+
+## New changes in the design 
+
+* Every smart contract where the smart contract holds money on behalf of an account has to have its own account balance 
+* Every transaction should create its own independent line in some relevant table so that if that line is deleted, the transaction is rolled back ... balance correction for previous entry is mandatory 
+* Internal transactions like contract trigger winners, deposit returns ie. Transactions that have happened in our database but are not on the blockchain with a txid ... this is being done so that we have a historical record of all the transactions that have happened in the databases 
