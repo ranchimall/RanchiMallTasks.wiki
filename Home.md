@@ -11,3 +11,4 @@
 10. [[Node.js Centralised Exchange Market for FLO Rupee pair]]
 11. [[Economic System Implementation through Blockchain]]
 12. [[Article Voting and Rating System]]
+13. [[List of technology required to execute Economic system]]
