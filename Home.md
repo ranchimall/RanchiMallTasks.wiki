@@ -13,3 +13,4 @@
 12. [[Article Voting and Rating System]]
 13. [[List of technology required to execute Economic system]]
 14. [[Shivam's Responsibilities]]
+15. [[Vivek's Tasks]]
